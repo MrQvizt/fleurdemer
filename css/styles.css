@@ -37,7 +37,7 @@ a:hover>.arr,button:hover>.arr{transform:translateX(4px)}
 .btn-line{border:1.5px solid var(--ink)}
 .btn-line:hover{background:var(--ink);color:var(--cream)}
 .btn-gold{background:var(--gold-g);background-size:200% 200%;color:var(--ink);animation:shimmer 6s ease infinite}
-.btn.block{width:100%}
+.btn-block{width:100%}
 .btn svg{width:18px;height:18px}
 @keyframes shimmer{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
 

@@ -301,7 +301,7 @@ function vCheckout(){
         <div class="field"><label>Card number</label><input autocomplete="off" placeholder="1234 1234 1234 1234"></div>
         <div class="two"><div class="field"><label>Expiry</label><input autocomplete="off" placeholder="MM / YY"></div><div class="field"><label>CVC</label><input autocomplete="off" placeholder="CVC"></div></div>
       </div>
-      <button class="btn btn-ink block pay" onclick="place()">${I.lock} Pay ${eur(tot)}</button>
+      <button class="btn btn-ink btn-block pay" onclick="place()">${I.lock} Pay ${eur(tot)}</button>
     </div>
     <aside class="co-side">
       <h3>Your order</h3>
@@ -333,7 +333,7 @@ function drawerHTML(){
   ${cart.length?`<div class="ship-bar">${left>0?`<b>${eur(left)}</b> away from free Malta & Gozo delivery`:'✿ You\'ve unlocked <b>free delivery</b>'}<div class="bar"><i style="width:${Math.min(100,s/FREE_SHIP*100)}%"></i></div></div>`:''}
   <div class="dr-items">${cart.length?cart.map(c=>{const p=P(c.id);return `<div class="line-item"><img src="${img(p.img)}" alt=""><div><div class="nm">${p.name}</div><small>${COLLECTIONS[p.coll].name}</small><div class="mini-qty"><button onclick="qty('${p.id}',-1)">−</button><span>${c.qty}</span><button onclick="qty('${p.id}',1)">+</button></div></div><div class="lp">${eur(p.price*c.qty)}<a onclick="qty('${p.id}',-999)">Remove</a></div></div>`}).join(''):`<div class="dr-empty">${FACE()}<p>Your bag is empty.</p><a class="btn btn-line" onclick="closeCart();go('#/shop/all')">Start shopping</a></div>`}</div>
   ${cart.length?`<div class="dr-foot"><div class="row"><span>Subtotal</span><span>${eur(s)}</span></div><small class="muted">Gift box included · delivery at checkout</small>
-  <button class="btn btn-ink block" onclick="closeCart();go('#/checkout')">Checkout · ${eur(s)}</button></div>`:''}`;
+  <button class="btn btn-ink btn-block" onclick="closeCart();go('#/checkout')">Checkout · ${eur(s)}</button></div>`:''}`;
 }
 function openCart(){drawer.innerHTML=drawerHTML();drawer.classList.add('on');scrim.classList.add('on')}
 function closeCart(){drawer.classList.remove('on');scrim.classList.remove('on')}
