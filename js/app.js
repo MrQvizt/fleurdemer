@@ -113,7 +113,6 @@ function vHome(){
     </div>
   </section>
 
-  <div class="marquee"><div class="track">${Array(2).fill(['One of a kind','✿','Hand-gilded','✿','Feather-light','✿','Hypoallergenic','✿','Small batch','✿','Wearable art','✿']).flat().map(t=>`<span>${t}</span>`).join('')}</div></div>
 
   <section class="block"><div class="wrap">
     <div class="sec-head reveal"><div><div class="eyebrow">The palette</div><h2>Shop by <em>colour</em></h2></div><p>Every pair starts with a colour story. Pick yours.</p></div>

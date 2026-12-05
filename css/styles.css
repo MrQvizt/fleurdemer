@@ -44,7 +44,7 @@ a:hover>.arr,button:hover>.arr{transform:translateX(4px)}
 /* chrome */
 .draft-pill{position:fixed;left:16px;bottom:16px;z-index:60;background:var(--ink);color:var(--cream);font-size:12px;padding:8px 14px;border-radius:999px;opacity:.9}
 .announce{background:var(--ink);color:var(--cream);font-size:13px;overflow:hidden;white-space:nowrap;height:38px;display:flex;align-items:center}
-.announce .track,.marquee .track{display:inline-flex;gap:28px;animation:marq 40s linear infinite;padding-left:28px}
+.announce .track{display:inline-flex;gap:28px;animation:marq 40s linear infinite;padding-left:28px}
 .announce i{color:var(--gold);font-style:normal}
 @keyframes marq{to{transform:translateX(-50%)}}
 header.site{position:sticky;top:0;z-index:40;transition:background .3s,box-shadow .3s,backdrop-filter .3s}
@@ -72,7 +72,7 @@ header.site.scrolled,[data-view]:not([data-view=home]) header.site{background:rg
 @keyframes draw{to{stroke-dashoffset:0}}
 
 /* hero */
-.hero{position:relative;padding:30px 0 90px;overflow:hidden}
+.hero{position:relative;padding:30px 0 90px}
 .hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;min-height:min(78vh,760px)}
 .hero h1{font-size:clamp(56px,8.4vw,128px);margin:22px 0 26px}
 .hero h1 em{display:inline-block;background:var(--gold-g);background-size:200% 200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shimmer 7s ease infinite;padding-right:.06em}
@@ -105,11 +105,6 @@ header.site.scrolled,[data-view]:not([data-view=home]) header.site{background:rg
 .price-note b{font-family:var(--serif);font-size:19px;font-weight:500;color:var(--ink)}
 @keyframes bob{50%{transform:translateY(-10px)}}
 
-/* marquee */
-.marquee{background:var(--emerald);color:var(--cream);overflow:hidden;white-space:nowrap;padding:22px 0;transform:rotate(-1.4deg);margin:0 -20px;position:relative;z-index:2;box-shadow:0 0 0 3px var(--gold)}
-.marquee .track{gap:36px;animation-duration:32s}
-.marquee span{font-family:var(--serif);font-size:38px;font-style:italic;font-weight:300}
-.marquee span:nth-child(even){color:var(--gold);font-style:normal}
 
 /* sections */
 .block{padding:110px 0}
@@ -428,7 +423,6 @@ details p{color:var(--ink-2);margin-top:10px;font-size:15px}
   .coll-grid{grid-template-columns:1fr}
   .ig{grid-template-columns:repeat(2,1fr)}
   .hero h1{font-size:54px}
-  .marquee span{font-size:28px}
   .ph-face,.st-face{opacity:.2}
   .tb-right{width:100%}.seg{overflow-x:auto}
 }
